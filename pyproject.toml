@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sesh-report"
+version = "0.1.0"
+description = "Nessus reporting with evidence-backed false-positive assessments"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+pdf = ["weasyprint>=68,<71"]
+
+[project.scripts]
+seshReport = "sesh_report.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sesh_report*"]
