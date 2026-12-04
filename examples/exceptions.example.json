@@ -1,0 +1,22 @@
+{
+  "rules": [
+    {
+      "id": "example-backported-fix",
+      "plugin_ids": [900001],
+      "cves": ["CVE-2020-0001"],
+      "groups": ["compute"],
+      "installed_rpms": ["example-agent-1.0-4.el10"],
+      "operating_system": "*Example Linux 10*",
+      "reason": "Illustrative only: a vendor advisory documents the fix in this installed build. Replace all selectors and evidence before use.",
+      "evidence": [
+        {
+          "title": "Example vendor backport assertion (placeholder)",
+          "url": "https://example.invalid/advisories/example-backport"
+        }
+      ],
+      "reviewed_by": "Example administrator",
+      "reviewed_on": "2026-01-01",
+      "review_after": "2026-12-31"
+    }
+  ]
+}

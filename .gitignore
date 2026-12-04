@@ -1,0 +1,15 @@
+*.nessus
+*.txt
+*.html
+*.nessus.*
+/nr
+/reports/
+/config.local.json
+/exceptions.local.json
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+/build/
+/dist/
+*.pdf

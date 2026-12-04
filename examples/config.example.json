@@ -1,0 +1,6 @@
+{
+  "groups": {
+    "compute": ["compute-*.example.invalid", "compute-*"],
+    "login": ["login-*.example.invalid", "login-*"]
+  }
+}
